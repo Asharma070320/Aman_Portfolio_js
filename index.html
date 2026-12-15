@@ -7,25 +7,27 @@
         <link rel="stylesheet" href="./style.css">
 
         <!-- =====BOX ICONS===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@3.6.0/fonts/remixicon.css" rel="stylesheet">
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">
 
 
 
-        <title>Portfolio</title>
+        <meta name="description" content="Aman Sharma - Frontend Engineer specialising in React.js, Next.js and TypeScript.">
+        <title>Aman Sharma | Frontend Engineer</title>
     </head>
     <body>
         <!--===== HEADER =====-->
         <header class="l-header">
             <nav class="nav bd-grid">
                 <div>
-                    <a href="#" class="nav__logo">Aman</a>
+                    <a href="#" class="nav__logo">Aman Sharma</a>
                 </div>
 
                 <div class="nav__menu" id="nav-menu">
                     <ul class="nav__list">
                         <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
                         <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#experience" class="nav__link">Experience</a></li>
                         <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
                         <li class="nav__item"><a href="#work" class="nav__link">Projects</a></li>
                         <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
@@ -42,14 +44,15 @@
             <!--===== HOME =====-->
             <section class="home bd-grid" id="home">
                 <div class="home__data">
-                    <h1 class="home__title">Hi,<br>I'm <span class="home__title-color">Aman</span><br> Web Designer</h1>
+                    <h1 class="home__title">Hi,<br>I'm <span class="home__title-color">Aman</span><br> Frontend Engineer</h1>
+                    <p class="home__tagline">React.js &middot; Next.js &middot; TypeScript &mdash; Available for immediate joining</p>
 
-                    <a href="" class="button">Resume</a>
+                    <a href="./Aman_Sharma_Resume.pdf" class="button" download="Aman_Sharma_Resume.pdf" target="_blank">Resume</a>
                 </div>
 
                 <div class="home__social">
                     <a target="_blank" href="https://www.linkedin.com/in/aman-sharma-2a1728269/" class="home__social-icon"><i class='bx bxl-linkedin'></i></a>
-                    <!-- <a target="_blank" href="" class="home__social-icon"><i class="ri-mail-line"></i></a> -->
+                    <a href="mailto:amansharmaes07@gmail.com" class="home__social-icon"><i class="ri-mail-line"></i></a>
                     <a target="_blank" href="https://github.com/Asharma070320" class="home__social-icon"><i class='bx bxl-github' ></i></a>
                     <a target="_blank" href="https://www.instagram.com/amansharma_0703/" class="home__social-icon"><i class='bx bxl-instagram-alt'></i></a>
                 </div>
@@ -77,9 +80,39 @@
                     </div>
                     
                     <div>
-                        <h2 class="about__subtitle">I'm Aman</h2>
-                        <p class="about__text">I'm a full stack developer, I possess a comprehensive skill set encompassing both front-end and back-end technologies. My proficiency spans HTML, CSS, JavaScript for client-side development, coupled with frameworks like React.js for robust user interfaces. On the server side, I am adept in Node.js and Express, ensuring efficient server logic and API development. My expertise extends to database management using SQL and NoSQL solutions like MongoDB. I am passionate about creating seamless, responsive web applications that prioritize user experience and functionality. Continuously learning and adapting to new technologies, I thrive in dynamic environments where innovation and problem-solving drive success.</p>           
+                        <h2 class="about__subtitle">I'm Aman Sharma</h2>
+                        <p class="about__text">Frontend Engineer with 2 years of experience building web applications using React.js, Next.js and TypeScript. I specialise in search, booking and host management workflows, reusable UI components and REST API integration.</p>
+                        <p class="about__text">I've delivered pricing features that increased booking conversion by ~15% and improved Lighthouse scores from 65 to 90+ through server-side rendering and Core Web Vitals improvements. Available for immediate joining.</p>
+                        <div class="about__stats">
+                            <div class="about__stat"><span class="about__stat-num">2</span><span class="about__stat-label">Years experience</span></div>
+                            <div class="about__stat"><span class="about__stat-num">~15%</span><span class="about__stat-label">Booking conversion lift</span></div>
+                            <div class="about__stat"><span class="about__stat-num">90+</span><span class="about__stat-label">Lighthouse score</span></div>
+                        </div>           
                     </div>                                   
+                </div>
+            </section>
+
+            <!--===== EXPERIENCE =====-->
+            <section class="experience section" id="experience">
+                <h2 class="section-title">Experience</h2>
+
+                <div class="experience__container bd-grid">
+                    <div class="experience__card">
+                        <div class="experience__header">
+                            <div>
+                                <h3 class="experience__role">Software Engineer</h3>
+                                <span class="experience__company">Unpaqd &middot; Gurugram</span>
+                            </div>
+                            <span class="experience__date">Dec 2024 &ndash; Nov 2026</span>
+                        </div>
+                        <ul class="experience__list">
+                            <li>Developed core search, listing and booking features using React.js, Next.js and TypeScript, supporting 1,000+ customers through integrated REST APIs and payment workflows.</li>
+                            <li>Optimized Next.js rendering, Open Graph metadata and Core Web Vitals, achieving a Lighthouse score above 90 through server-side rendering and targeted performance work.</li>
+                            <li>Built the <strong>Bid Your Stay</strong> offer-based pricing flow in React.js, increasing booking conversion by ~15% by letting travelers propose their own prices.</li>
+                            <li>Streamlined host onboarding with listing, availability and booking management features, cutting setup time for 500+ homestay owners from 2 days to under 4 hours.</li>
+                            <li>Integrated payment gateway APIs and Google Tag Manager analytics supporting 500+ monthly transactions, and set up GitHub Actions CI/CD pipelines for automated testing and builds.</li>
+                        </ul>
+                    </div>
                 </div>
             </section>
 
@@ -87,62 +120,62 @@
             <section class="skills section" id="skills">
                 <h2 class="section-title">Skills</h2>
 
-                <div class="skills__container bd-grid">          
+                <div class="skills__container bd-grid">
                     <div>
-                        <h2 class="skills__subtitle">Profesional Skills</h2>
-                        <p class="skills__text"> I excel in HTML, CSS, and JavaScript, leveraging them to craft intuitive and visually appealing front-end experiences. Additionally, I specialize in React.js, proficiently building interactive and scalable web applications that meet modern standards of performance and usability.</p>
+                        <h2 class="skills__subtitle">Professional Skills</h2>
+                        <p class="skills__text">I build fast, accessible and maintainable interfaces with React.js, Next.js and TypeScript &mdash; from reusable component libraries to SEO-friendly, server-rendered pages backed by well-tested code.</p>
                         <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-html5 skills__icon'></i>
-                                <span class="skills__name">HTML5</span>
-                            </div>
-                            <div class="skills__bar skills__html">
-
-                            </div>
-                            <div>
-                                <span class="skills__percentage">85%</span>
-                            </div>
+                            <div class="skills__names"><i class='bx bxl-react skills__icon'></i><span class="skills__name">React.js</span></div>
+                            <div class="skills__bar skills__react"></div>
+                            <div><span class="skills__percentage">90%</span></div>
                         </div>
                         <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-css3 skills__icon'></i>
-                                <span class="skills__name">CSS3</span>
-                            </div>
-                            <div class="skills__bar skills__css">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">80%</span>
-                            </div>
+                            <div class="skills__names"><i class='ri-nextjs-fill skills__icon'></i><span class="skills__name">Next.js</span></div>
+                            <div class="skills__bar skills__next"></div>
+                            <div><span class="skills__percentage">85%</span></div>
                         </div>
                         <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-javascript skills__icon' ></i>
-                                <span class="skills__name">JAVASCRIPT</span>
-                            </div>
-                            <div class="skills__bar skills__js">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">75%</span>
-                            </div>
+                            <div class="skills__names"><i class='bx bxl-typescript skills__icon'></i><span class="skills__name">TypeScript</span></div>
+                            <div class="skills__bar skills__ts"></div>
+                            <div><span class="skills__percentage">85%</span></div>
                         </div>
                         <div class="skills__data">
-                            <div class="skills__names">
-                                <i class='bx bxl-react skills__icon'></i>
-                                <span class="skills__name">React.JS</span>
-                            </div>
-                            <div class="skills__bar skills__ux">
-                                
-                            </div>
-                            <div>
-                                <span class="skills__percentage">75%</span>
-                            </div>
+                            <div class="skills__names"><i class='bx bxl-javascript skills__icon'></i><span class="skills__name">JavaScript (ES6+)</span></div>
+                            <div class="skills__bar skills__js"></div>
+                            <div><span class="skills__percentage">90%</span></div>
+                        </div>
+                        <div class="skills__data">
+                            <div class="skills__names"><i class='bx bxl-redux skills__icon'></i><span class="skills__name">Redux Toolkit</span></div>
+                            <div class="skills__bar skills__redux"></div>
+                            <div><span class="skills__percentage">80%</span></div>
                         </div>
                     </div>
-                    
-                    <div>              
-                        <img src="./work3.jpg" alt="" class="skills__img">
+
+                    <div class="skills__groups">
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">Languages</h3>
+                            <div class="skills__tags"><span>JavaScript (ES6+)</span><span>TypeScript</span><span>HTML5</span><span>CSS3</span></div>
+                        </div>
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">Frontend</h3>
+                            <div class="skills__tags"><span>React.js</span><span>Next.js</span><span>Redux Toolkit</span><span>Redux</span><span>Context API</span></div>
+                        </div>
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">UI Development</h3>
+                            <div class="skills__tags"><span>Tailwind CSS</span><span>Styled Components</span><span>Material UI</span><span>Storybook</span><span>Responsive Design</span></div>
+                        </div>
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">Testing &amp; Quality</h3>
+                            <div class="skills__tags"><span>Jest</span><span>Playwright</span><span>Unit Testing</span><span>E2E Testing</span><span>ESLint</span></div>
+                        </div>
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">Cloud, DevOps &amp; Tools</h3>
+                            <div class="skills__tags"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>CI/CD</span><span>Vercel</span></div>
+                        </div>
+                        <div class="skills__group">
+                            <h3 class="skills__group-title">APIs, Platforms &amp; Mobile</h3>
+                            <div class="skills__tags"><span>REST APIs</span><span>API Integration</span><span>Firebase</span><span>Netlify</span><span>React Native</span></div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -150,6 +183,39 @@
             <!--===== WORK =====-->
             <section class="work section" id="work">
                 <h2 class="section-title">Projects</h2>
+
+                <div class="projects__container bd-grid">
+                    <div class="project__card">
+                        <span class="project__date">Nov 2026</span>
+                        <h3 class="project__title">AI End-to-End Test Generator</h3>
+                        <p class="project__stack">TypeScript &middot; Claude API &middot; Playwright</p>
+                        <ul class="project__list">
+                            <li>Led development of an AI-powered testing CLI that generates and runs Playwright tests using the Claude API.</li>
+                            <li>Won 1st prize in an internal AI innovation challenge for automating web application regression testing.</li>
+                        </ul>
+                    </div>
+                    <div class="project__card">
+                        <span class="project__date">Mar 2024</span>
+                        <h3 class="project__title">Live Code Editor</h3>
+                        <p class="project__stack">JavaScript &middot; HTML &middot; CSS</p>
+                        <ul class="project__list">
+                            <li>Browser-based development environment with integrated HTML, CSS and JavaScript editing.</li>
+                            <li>Real-time previews cut development iteration time by 20% through immediate visual feedback.</li>
+                        </ul>
+                        <a target="_blank" href="https://code-pen-lemon.vercel.app/home/auth" class="project__link">Live demo <i class='bx bx-right-arrow-alt'></i></a>
+                    </div>
+                    <div class="project__card">
+                        <span class="project__date">Dec 2023</span>
+                        <h3 class="project__title">Rental Booking &amp; Availability Dashboard</h3>
+                        <p class="project__stack">Next.js &middot; TypeScript &middot; REST APIs</p>
+                        <ul class="project__list">
+                            <li>Booking and availability dashboard supporting 2 user roles with role-specific workflows.</li>
+                            <li>Automated host availability updates via REST APIs and reusable calendar controls, reducing manual scheduling effort by 30%.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h3 class="work__subtitle">More of my work</h3>
 
                 <div class="work__container bd-grid">
                      <a target="_blank" href="https://gaming-xi-topaz.vercel.app/" class="work__img">
@@ -183,11 +249,46 @@
                 </div>
             </section>
 
+            <!--===== EDUCATION & ACHIEVEMENTS =====-->
+            <section class="education section" id="education">
+                <h2 class="section-title">Education &amp; Achievements</h2>
+
+                <div class="education__container bd-grid">
+                    <div class="education__col">
+                        <div class="education__card">
+                            <h3 class="education__title">Frontend Development Program (React.js Training)</h3>
+                            <span class="education__place">Geekster &middot; Remote</span>
+                            <span class="education__date">May 2023 &ndash; Apr 2024</span>
+                        </div>
+                        <div class="education__card">
+                            <h3 class="education__title">B.Tech, Electronics Engineering</h3>
+                            <span class="education__place">Bikaner Technical University &middot; Bikaner</span>
+                            <span class="education__date">Aug 2018 &ndash; Sep 2022</span>
+                        </div>
+                    </div>
+                    <div class="education__col">
+                        <div class="education__card">
+                            <h3 class="education__title">Achievements</h3>
+                            <ul class="experience__list">
+                                <li>Won First Prize in an Internal AI Innovation Challenge for a Test Automation CLI.</li>
+                                <li>Guided a Geekathon team to secure First Place as a mentor.</li>
+                                <li>Mentored junior developers during Geekathon and guided team participation.</li>
+                            </ul>
+                        </div>
+                        <div class="education__card">
+                            <h3 class="education__title">Certifications</h3>
+                            <div class="skills__tags"><span>Frontend Development with React.js</span><span>AI-Powered E2E Test Automation</span><span>TypeScript Development</span><span>Web Performance &amp; SEO Optimization</span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <!--===== CONTACT =====-->
             <section class="contact section" id="contact">
                 <h2 class="section-title">Contact</h2>
             
                 <div class="contact__container bd-grid">
+                    <p class="contact__text">Open to Frontend Engineer roles &mdash; available for immediate joining.<br>Email me at <a href="mailto:amansharmaes07@gmail.com">amansharmaes07@gmail.com</a> or use the form below.</p>
                     <form id="contact-form" class="contact__form">
                         <input type="text" name="from_name" placeholder="Name" class="contact__input" required>
                         <input type="email" name="from_email" placeholder="Email" class="contact__input" required>
@@ -206,10 +307,10 @@
                 <a target="_blank" href="https://www.linkedin.com/in/aman-sharma-2a1728269/" class="footer__icon"><i class='bx bxl-linkedin'></i></a>
                 <a  target="_blank" href="https://www.instagram.com/amansharma_0703/" class="footer__icon"><i class='bx bxl-instagram' ></i></a>
                 <a target="_blank" href="https://github.com/Asharma070320" class="footer__icon"><i class='bx bxl-github' ></i></a>
-                <!-- <a href="#" class="footer__icon"><i class="ri-mail-line"></i></a> -->
+                <a href="mailto:amansharmaes07@gmail.com" class="footer__icon"><i class="ri-mail-line"></i></a>
                 <a target="_blank" href="https://x.com/AmanSha48914636" class="footer__icon"><i class='bx bxl-twitter' ></i></a>
             </div>
-            <!-- <p class="footer__copy">&#169; Bedimcode. All rigths reserved</p> -->
+            <p class="footer__copy">&#169; 2026 Aman Sharma</p>
         </footer>
 
 
