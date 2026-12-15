@@ -54,39 +54,5 @@ const sr = ScrollReveal({
 sr.reveal('.home__data, .about__img, .skills__subtitle, .skills__text',{}); 
 sr.reveal('.home__img, .about__subtitle, .about__text, .skills__img',{delay: 300}); 
 sr.reveal('.home__social-icon',{ interval: 200}); 
-sr.reveal('.skills__data, .work__img, .contact__input',{interval: 200}); 
-
-
-// for download
-
-document.addEventListener('DOMContentLoaded', function() {
-    const resumeButton = document.querySelector('.button');
-    
-    resumeButton.addEventListener('click', function() {
-        // Assuming your resume file is named 'resume.pdf'
-        const resumeUrl = './As.pdf';
-        
-        // Create an anchor element
-        const downloadLink = document.createElement('a');
-        
-        // Set the href attribute to the URL of your resume file
-        downloadLink.href = resumeUrl;
-        
-        // Set the download attribute to specify the filename to be downloaded
-        downloadLink.setAttribute('download', 'resume.pdf');
-        
-        // Optionally, set the target attribute to '_blank' to open the file in a new tab
-        downloadLink.setAttribute('target', '_blank');
-        
-        // Append the anchor element to the body
-        document.body.appendChild(downloadLink);
-        
-        // Trigger a click event on the anchor element
-        downloadLink.click();
-        
-        // Remove the anchor element from the body
-        document.body.removeChild(downloadLink);
-    });
-});
-
-
+sr.reveal('.skills__data, .work__img, .contact__input',{interval: 200});
+sr.reveal('.experience__card, .project__card, .skills__group, .education__card',{interval: 150});
