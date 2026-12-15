@@ -72,13 +72,17 @@ strong { color: var(--text-strong); font-weight: 600; }
 
 /* ===== Sidebar ===== */
 .avatar {
-  width: 72px;
-  height: 72px;
+  width: 112px;
+  height: 112px;
   border-radius: 50%;
-  object-fit: cover;
-  border: 2px solid var(--border);
-  margin-bottom: 20px;
-  background: var(--bg-elev);
+  border: 2px solid rgba(94, 234, 212, 0.35);
+  margin-bottom: 24px;
+  background-color: var(--bg-elev);
+  background-image: url("./Cheerful%20Caf%C3%A9%20Conversation%20with%20Coffee.png");
+  background-size: 280%;
+  background-position: 51% 43%;
+  background-repeat: no-repeat;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
 }
 .name {
   font-size: clamp(2.2rem, 5vw, 3rem);
