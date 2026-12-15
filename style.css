@@ -291,17 +291,20 @@ img {
   border-radius: 0.5rem;
   z-index: var(--z-back);
 }
-.skills__html {
+.skills__react {
+  width: 90%;
+}
+.skills__next {
   width: 85%;
 }
-.skills__css {
-  width: 80%;
+.skills__ts {
+  width: 85%;
 }
 .skills__js {
-  width: 75%;
+  width: 90%;
 }
-.skills__ux {
-  width: 75%;
+.skills__redux {
+  width: 80%;
 }
 .skills__img {
   border-radius: 0.5rem;
@@ -486,4 +489,156 @@ img {
   .home__img {
     width: 450px;
   }
+}
+/* ===== HOME TAGLINE ===== */
+.home__tagline {
+  margin-top: -1.5rem;
+  margin-bottom: var(--mb-4);
+  font-weight: var(--font-semi);
+  opacity: .8;
+}
+
+/* ===== ABOUT STATS ===== */
+.about__text {
+  margin-bottom: var(--mb-2);
+}
+.about__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: var(--mb-4);
+}
+.about__stat {
+  flex: 1 1 120px;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  box-shadow: 0px 4px 25px rgba(14, 36, 49, 0.15);
+  text-align: center;
+}
+.about__stat-num {
+  display: block;
+  font-size: var(--h2-font-size);
+  font-weight: 700;
+  color: var(--first-color);
+}
+.about__stat-label {
+  font-size: var(--smaller-font-size);
+}
+
+/* ===== CARDS (experience / projects / education) ===== */
+.experience__card, .project__card, .education__card, .skills__group {
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  box-shadow: 0px 4px 25px rgba(14, 36, 49, 0.15);
+  background: #fff;
+}
+.experience__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-bottom: var(--mb-2);
+}
+.experience__role, .project__title, .education__title, .skills__group-title {
+  margin: 0 0 .25rem;
+  font-size: 1.1rem;
+}
+.experience__company, .education__place {
+  display: block;
+  color: var(--first-color);
+  font-weight: var(--font-semi);
+}
+.experience__date, .project__date, .education__date {
+  font-size: var(--smaller-font-size);
+  font-weight: var(--font-semi);
+  opacity: .7;
+}
+.experience__list, .project__list {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+.experience__list li, .project__list li {
+  margin-bottom: .5rem;
+  line-height: 1.6;
+}
+
+/* ===== SKILL GROUPS ===== */
+.skills__groups {
+  display: grid;
+  gap: 1rem;
+}
+.skills__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: .5rem;
+}
+.skills__tags span {
+  font-size: var(--smaller-font-size);
+  font-weight: var(--font-semi);
+  padding: .3rem .75rem;
+  border-radius: 1rem;
+  background-color: hsl(var(--hue-color), 89%, 95%);
+  color: var(--first-color);
+}
+
+/* ===== PROJECTS ===== */
+.projects__container {
+  gap: 2rem;
+  margin-bottom: var(--mb-6);
+}
+.project__card {
+  display: flex;
+  flex-direction: column;
+}
+.project__stack {
+  font-size: var(--smaller-font-size);
+  color: var(--first-color);
+  font-weight: var(--font-semi);
+  margin-bottom: var(--mb-2);
+}
+.project__link {
+  margin-top: auto;
+  color: var(--first-color);
+  font-weight: var(--font-semi);
+  display: inline-flex;
+  align-items: center;
+}
+.work__subtitle {
+  text-align: center;
+  margin-bottom: var(--mb-2);
+}
+
+/* ===== EDUCATION ===== */
+.education__container {
+  gap: 2rem;
+}
+.education__col {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+.education__date {
+  display: block;
+}
+
+/* ===== CONTACT TEXT ===== */
+.contact__text {
+  text-align: center;
+  margin-bottom: var(--mb-2);
+  line-height: 1.7;
+}
+.contact__text a {
+  color: var(--first-color);
+  font-weight: var(--font-semi);
+}
+
+@media screen and (min-width: 576px) {
+  .projects__container { grid-template-columns: repeat(2, 1fr); }
+  .education__container { grid-template-columns: repeat(2, 1fr); }
+}
+@media screen and (min-width: 768px) {
+  .projects__container { grid-template-columns: repeat(3, 1fr); }
+  .skills__container { align-items: start; }
+  .skills__groups { grid-template-columns: repeat(2, 1fr); }
 }
